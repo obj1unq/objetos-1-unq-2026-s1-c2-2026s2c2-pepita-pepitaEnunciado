@@ -2,6 +2,6 @@ object pepita {
   var energy = 100
   
   method volar() {
-    energia = energia - 10
+    energy = energy - 10
   }
 }
